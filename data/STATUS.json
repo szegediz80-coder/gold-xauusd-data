@@ -2,16 +2,16 @@
   "instrument": "XAU/USD",
   "price_side": "ASK",
   "timezone": "UTC",
-  "window_start_utc": "2023-12-13",
-  "checked_at_utc": "2026-12-13T17:31:42Z",
-  "last_h1_open_utc": "2026-12-11T21:00:00Z",
-  "last_d1_date_utc": "2026-12-11",
-  "h1_count": 17741,
+  "window_start_utc": "2023-12-14",
+  "checked_at_utc": "2026-12-14T07:48:54Z",
+  "last_h1_open_utc": "2026-12-13T23:00:00Z",
+  "last_d1_date_utc": "2026-12-13",
+  "h1_count": 17719,
   "d1_count": 934,
   "complete_historical_backfill": true,
   "latest_data_source": "daily_m1_for_current_month_monthly_h1_for_history",
   "recent_m1_download_successful": true,
-  "last_h1_age_hours": 44.53,
+  "last_h1_age_hours": 8.82,
   "current_hourly_data_fresh": false,
   "completed_m1_days": [
     "2026-12-01",
@@ -23,12 +23,13 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-13"
   ],
   "checkpoint_months_requeued": [],
   "checkpoint_m1_days_requeued": [],
   "failed_m1_days_this_run": [
-    "2026-12-13"
+    "2026-12-14"
   ],
   "completed_month_count": 36,
   "remaining_month_count": 0,
