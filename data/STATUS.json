@@ -2,17 +2,17 @@
   "instrument": "XAU/USD",
   "price_side": "ASK",
   "timezone": "UTC",
-  "window_start_utc": "2023-12-30",
-  "checked_at_utc": "2026-12-30T19:27:50Z",
-  "last_h1_open_utc": "2026-12-29T23:00:00Z",
-  "last_d1_date_utc": "2026-12-29",
-  "h1_count": 17717,
-  "d1_count": 934,
+  "window_start_utc": "2023-12-31",
+  "checked_at_utc": "2026-12-31T01:00:41Z",
+  "last_h1_open_utc": "2026-12-30T23:00:00Z",
+  "last_d1_date_utc": "2026-12-30",
+  "h1_count": 17740,
+  "d1_count": 935,
   "complete_historical_backfill": true,
   "latest_data_source": "daily_m1_for_current_month_monthly_h1_for_history",
   "recent_m1_download_successful": true,
-  "last_h1_age_hours": 20.46,
-  "current_hourly_data_fresh": false,
+  "last_h1_age_hours": 2.01,
+  "current_hourly_data_fresh": true,
   "completed_m1_days": [
     "2026-12-01",
     "2026-12-02",
@@ -37,12 +37,15 @@
     "2026-12-24",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "checkpoint_months_requeued": [],
+  "checkpoint_months_requeued": [
+    "2023-12"
+  ],
   "checkpoint_m1_days_requeued": [],
   "failed_m1_days_this_run": [
-    "2026-12-30"
+    "2026-12-31"
   ],
   "completed_month_count": 36,
   "remaining_month_count": 0,
